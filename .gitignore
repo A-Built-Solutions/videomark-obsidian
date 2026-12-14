@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output (attached to GitHub Releases, not committed)
+main.js
+*.js.map
+
+# Local Obsidian plugin state & secrets (never commit user tokens!)
+data.json
+.obsidian/
+
+# Environment & credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+cookies.txt
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+coverage/
+tmp/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

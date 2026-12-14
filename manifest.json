@@ -1,0 +1,10 @@
+{
+  "id": "videomark",
+  "name": "VideoMark",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Two-way sync your VideoMark video notes with Obsidian while keeping original video links protected.",
+  "author": "VideoMark",
+  "authorUrl": "https://videomark.online",
+  "isDesktopOnly": false
+}

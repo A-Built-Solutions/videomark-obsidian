@@ -1,0 +1,12 @@
+.videomark-status-box {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+.videomark-status-box strong {
+  color: var(--text-normal);
+}
